@@ -41,6 +41,7 @@
 </div>
 
 ## Reference Servers
+- [claw-army/claude-node](https://github.com/claw-army/claude-node) - Python subprocess bridge for Claude Code CLI, giving Python code direct access to Claude Code native capabilities via stream-json.
 
 These servers aim to demonstrate MCP features and the TypeScript and Python SDKs.
 
